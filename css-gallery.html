@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Gallary</title>
+    <style>
+        header {
+            width: 100%; height: 100px;
+            background-color: antiquewhite;
+             display: flex; flex-direction: column;
+             align-items: center; justify-content: space-between; 
+        }
+        
+        footer {
+            background-color: antiquewhite;
+        }
+        main {
+            padding-top: 100px; padding-bottom: 100px;
+        }
+
+        .gallary {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px; padding: 20px; max-width: 1200px; margin: 0 auto;
+        }
+
+        .gallary-item {
+            background-color: antiquewhite;
+            border-radius: 20px; 
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            overflow: hidden; 
+        }
+
+        .gallary-item :hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 15px rgba(0, 0, 0, 0.1);
+        }
+
+        .gallary-item img {
+            width: 100%; height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Chinese Ancient Homes</h1>
+    </header>
+    <br />
+    
+    <main>
+
+    <div class="gallary">
+
+        <div class="gallary-item">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTanP61QTjjdtRlEptcOC3nykKvO6JO3cv8NQ&s" width=" " alt="" />
+        </div>
+
+        <div class="gallary-item">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQZKrRvi0WKOybrkuvX9UZoagv5qdnQ0eykCQ&s" alt="" />
+        </div>
+
+        <div class="gallary-item">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSwN2_t73OjalN3L78_xc8EkbUWEsEjK2KnQA&s" alt="" />
+        </div>
+
+        <div class="gallary-item">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQhE1DLudNpq7rB7EUsvDIZMltvyPZ0CaCZLA&s" alt="" />
+        </div>
+
+        <div class="gallary-item">
+            <img src="https://lldanduno.com/cdn/shop/articles/traditional_chinese_courtyard_interior.jpg?v=1738780475" alt="" />
+        </div>
+
+        <div class="gallary-item">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRBnhDkdn_1jk2ASn016JTb6xUC6_B3FFegOA&s" alt="" />
+        </div>
+
+        <div class="gallary-item">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQQQEASedlPtl9tBwv4dCoHURnC_GjWlj-bew&s" alt="" />
+        </div>
+
+        <div class="gallary-item">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSVy82M9zA_BHshyHM59bQH2_KQ-2tnpADpfg&s" alt="" />
+        </div>
+
+    </div>
+    </main>
+    <br />
+
+    <footer>
+        <h2>copyright2026| created by Perah Ghanghro| All Right Reserve</h2>
+    </footer>
+    
+</body>
+</html>
